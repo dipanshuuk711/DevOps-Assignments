@@ -15,5 +15,5 @@ Completed Linux Basics assignment covering common command-line tasks and Linux f
 ## Files
 
 - `Linux_Basics_Dipanshu.zip` — archive containing the assignment PDF
-- `Screenshot From …` — screenshots documenting the assignment work
+- `Screenshots/` — named screenshots documenting the assignment work
 - `*.png` and `*.webp` — supporting images

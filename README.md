@@ -1,18 +1,20 @@
 # DevOps Assignments
 
-Completed assignments for practicing Linux fundamentals, Python, and Bash. Each assignment is kept in its own folder with its documentation and supporting files.
+This repository contains completed assignments and supporting materials for Linux, Python, and Bash practice. Each assignment has its own directory with a README, code or archive files, and screenshots.
 
 ## Assignments
 
 ### Linux Basics
 
-See [`Linux_Basics_Dipanshu/`](Linux_Basics_Dipanshu/) for the assignment archive, supporting images, and screenshots of completed Linux command-line tasks. Screenshots are organized in [`Linux_Basics_Dipanshu/Screenshots/`](Linux_Basics_Dipanshu/Screenshots/).
+[`Linux_Basics_Dipanshu/`](Linux_Basics_Dipanshu/) contains an archive of the assignment PDF, two supporting images, and screenshots documenting the Linux command-line work. The screenshots are in [`Linux_Basics_Dipanshu/Screenshots/`](Linux_Basics_Dipanshu/Screenshots/).
 
-Topics include file and directory operations, viewing and searching text, archiving, downloading files, permissions, environment variables, and checking system or service information.
+Topics include file and directory operations, viewing and searching text, zip archives, file downloads, permissions, environment variables, block storage, memory and uptime, and service status.
 
 ### Python and Bash
 
-See [`Python_and_Bash_Dipanshu/`](Python_and_Bash_Dipanshu/) for the assignment PDF and archive, Python scripts, sample text file, and screenshots. Its README lists the programs and how to run them.
+[`Python_and_Bash_Dipanshu/`](Python_and_Bash_Dipanshu/) contains the assignment PDF and ZIP archive, four Python programs, the `notes.txt` sample file, program screenshots, and a visual assignment overview. See its [README](Python_and_Bash_Dipanshu/README.md) for descriptions and run instructions.
+
+The Python tasks cover grade checking with conditionals, managing student grades with a dictionary, writing to a text file, and reading from a text file.
 
 ## Repository structure
 
@@ -20,12 +22,13 @@ See [`Python_and_Bash_Dipanshu/`](Python_and_Bash_Dipanshu/) for the assignment 
 DevOps-Assignments/
 ├── Linux_Basics_Dipanshu/
 │   ├── README.md
-│   ├── Screenshots/
 │   ├── Linux_Basics_Dipanshu.zip
-│   └── supporting images
+│   ├── supporting PNG images
+│   └── Screenshots/
 ├── Python_and_Bash_Dipanshu/
 │   ├── README.md
-│   ├── Python scripts and notes.txt
+│   ├── Assignment_Overview.png
+│   ├── Python programs and notes.txt
 │   ├── assignment PDF and ZIP archive
 │   └── Screenshots/
 └── README.md

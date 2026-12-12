@@ -1,6 +1,6 @@
 # Python and Bash Assignment
 
-This folder contains my completed Python assignment work, along with screenshots of the programs and the assignment PDF.
+This folder contains the completed Python assignment, its PDF and ZIP archive, program screenshots, and a visual overview of the assignment tasks.
 
 ## Programs
 
@@ -27,5 +27,6 @@ Run `Writing_To_A_file.py` before `ReadingFromAFile.py` if `notes.txt` does not 
 ## Included materials
 
 - `Assignment_2_Python_and_Bash_Dipanshu.pdf` — assignment instructions
-- `*.png` — screenshots documenting the completed programs
+- [`Assignment_Overview.png`](Assignment_Overview.png) — visual summary of the objective and four tasks
+- `Screenshots/` — screenshots documenting the completed programs
 - `Python_and_Bash_Dipanshu.zip` — assignment archive

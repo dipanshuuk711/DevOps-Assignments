@@ -27,6 +27,6 @@ DevOps-Assignments/
 │   ├── README.md
 │   ├── Python scripts and notes.txt
 │   ├── assignment PDF and ZIP archive
-│   └── screenshots
+│   └── Screenshots/
 └── README.md
 ```

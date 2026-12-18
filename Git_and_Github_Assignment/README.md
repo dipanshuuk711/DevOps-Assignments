@@ -2,6 +2,8 @@
 
 This folder contains a Flask application with signup and to-do forms, a MongoDB backend, and a sample JSON API.
 
+![Repo overview png] /Git.png
+
 ## Features
 
 - `GET /` displays the signup form; `POST /` saves its submitted fields to MongoDB.

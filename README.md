@@ -1,8 +1,8 @@
 # DevOps Assignments
 
-A portfolio of hands-on work in Linux, Python, Flask, MongoDB, and Git/GitHub. Each assignment folder contains its code, documentation, screenshots, or other submission materials.
+A portfolio of hands-on work in Linux, Python, Flask, MongoDB, Git/GitHub, and Docker. Each assignment folder contains its code, documentation, screenshots, or other submission materials.
 
-![Overview of the Linux, Python and Bash, Flask and MongoDB, and Git/GitHub assignments](repository-overview.png)
+![Overview of the Linux, Python and Bash, Flask and MongoDB, Git/GitHub, and Docker assignments](repository-overview.png)
 
 ## Assignments
 
@@ -22,9 +22,15 @@ Run the scripts with Python 3 from the assignment directory. Run `Writing_To_A_f
 
 ### Git and GitHub Assignment
 
-[`Git_and_Github_Assignment/`](Git_and_Github_Assignment/) contains the latest assignment project: a Flask app with a signup form, a to-do item form, a success page, and a sample JSON endpoint at `/api`. Signup and to-do submissions are saved to MongoDB; the app provides `/`, `/todo`, `/success`, `/submittodoitem`, and `/api` routes. The assignment image is `Git.png`.
+[`Git_and_Github_Assignment/`](Git_and_Github_Assignment/) contains a Flask app with a signup form, a to-do item form, a success page, and a sample JSON endpoint at `/api`. Signup and to-do submissions are saved to MongoDB; the app provides `/`, `/todo`, `/success`, `/submittodoitem`, and `/api` routes. The assignment image is `Git.png`.
 
-To run either Flask project, install its dependencies with `pip install -r requirements.txt`, set `MONGO_URI` to your MongoDB connection string, then start the app with `python app.py` from that project's directory.
+### Docker with Node.js and Flask
+
+[`Docker_with_Node_and_Flask/`](Docker_with_Node_and_Flask/) contains a two-service web application. An Express and EJS frontend serves the form on port `3000` and sends submissions to a Flask JSON API on port `8000`. Flask validates the submitted name and password and stores records in MongoDB. Docker Compose builds and runs both services on a shared network; the frontend reaches the backend at `http://backend:8000/api` using the Compose service name. The folder includes both Dockerfiles, the Compose configuration, application source, a README, and [`assignment-overview.png`](Docker_with_Node_and_Flask/assignment-overview.png).
+
+From that folder, start the application with `docker compose up --build -d`, inspect it at `http://localhost:3000`, and stop it with `docker compose down`. Configure `MONGO_URL` in `backend/.env` for the MongoDB connection.
+
+To run either standalone Flask project, install its dependencies with `pip install -r requirements.txt`, set `MONGO_URI` to your MongoDB connection string, then start the app with `python app.py` from that project's directory.
 
 ## Repository structure
 
@@ -46,11 +52,17 @@ DevOps-Assignments/
 │   ├── requirements.txt
 │   ├── backend/
 │   └── templates/
-└── Git_and_Github_Assignment/
+├── Git_and_Github_Assignment/
+│   ├── README.md
+│   ├── Git.png
+│   ├── app.py
+│   └── requirements.txt
+└── Docker_with_Node_and_Flask/
     ├── README.md
-    ├── Git.png
-    ├── app.py
-    ├── requirements.txt
-    ├── backend/
-    └── templates/
+    ├── assignment-overview.png
+    ├── docker-compose.yaml
+    ├── Dockerfile-frontend
+    ├── Dockerfile-backend
+    ├── frontend/
+    └── backend/
 ```

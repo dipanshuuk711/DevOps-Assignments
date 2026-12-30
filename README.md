@@ -1,8 +1,8 @@
 # DevOps Assignments
 
-A collection of practical assignments exploring Linux administration, Python scripting, web development, version control, and containerization. Each project directory includes its source files and relevant supporting material such as documentation, screenshots, or an assignment archive.
+A collection of practical assignments exploring Linux administration, Python scripting, web development, version control, containerization, and cloud infrastructure. Each project directory includes source code or assignment materials such as documentation, screenshots, and archives.
 
-![Overview of the Linux, Python and Bash, Flask and MongoDB, Git and GitHub, and Docker assignments](repository-overview.png)
+![Overview of the six DevOps assignments, from Linux fundamentals through AWS deployment](repository-overview.png)
 
 ## Projects
 
@@ -13,6 +13,7 @@ A collection of practical assignments exploring Linux administration, Python scr
 | [Flask and MongoDB](Flask%20and%20MongoDB/) | Flask, forms, and MongoDB | A signup form that stores submissions in MongoDB, plus a sample JSON endpoint at `/api`. |
 | [Git and GitHub Assignment](Git_and_Github_Assignment/) | Git workflow and Flask | A Flask signup and to-do application with MongoDB-backed submissions and a sample JSON endpoint. |
 | [Docker with Node and Flask](Docker_with_Node_and_Flask/) | Docker Compose and services | An Express and EJS frontend connected to a Flask API, with both services configured to run through Docker Compose. |
+| [AWS Deployment](AWS_Deployment/) | AWS infrastructure and deployment | Three deployment patterns for the Express frontend and Flask backend: one EC2 host, separate EC2 hosts, and ECS services using ECR and a VPC. Includes the assignment PDF and an architecture overview. |
 
 ## Getting started
 
@@ -50,6 +51,16 @@ docker compose up --build -d
 ```
 
 Open <http://localhost:3000> for the frontend. The Compose setup also publishes the Flask API on port `8000`. Stop and remove the containers with `docker compose down`.
+
+### AWS deployment
+
+The [AWS Deployment](AWS_Deployment/) assignment documents three ways to deploy the Docker-with-Node-and-Python application:
+
+1. Run Nginx, the Express frontend, and the Flask backend on one Amazon Linux 2023 EC2 instance. Express calls Flask locally, and Flask stores form submissions in MongoDB Atlas.
+2. Split the frontend and backend across two EC2 instances. Nginx and Express run on the frontend host; Express reaches Flask on port `8000` through the private network, with access restricted to the frontend security group.
+3. Build separate frontend and backend images, push them to Amazon ECR, and run the services on Amazon ECS with ECS Express Mode and VPC networking. MongoDB Atlas remains the database.
+
+The assignment PDF contains the deployment walkthrough and screenshots. Its recorded live endpoints are listed in [AWS_Deployment/README.md](AWS_Deployment/README.md); EC2 public IP addresses can change when an instance is stopped and started.
 
 ## Repository contents
 

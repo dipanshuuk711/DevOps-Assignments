@@ -24,15 +24,6 @@ This assignment deploys the Express frontend and Flask backend from [Docker with
 - Separate ECS services run the Express frontend and Flask backend using ECS Express Mode in the default VPC.
 - ECS provides HTTPS load balancers and service networking; the backend connects to MongoDB Atlas.
 
-## Recorded endpoints
-
-The PDF records the ECS Express Mode endpoints below:
-
-- Frontend: <https://ex-649f722691314135a0bf49047dc2c8dd.ecs.ap-south-1.on.aws/>
-- Backend greeting: <https://fl-60d2a52ec5ec4c619ebf3a61e8c05461.ecs.ap-south-1.on.aws/>
-- Backend API: <https://fl-60d2a52ec5ec4c619ebf3a61e8c05461.ecs.ap-south-1.on.aws/api>
-
-The assignment also includes EC2 public IPs from earlier runs. Those addresses may change after an instance is stopped and started, so use the current instance public IP for an EC2 deployment.
 
 ## Source application
 

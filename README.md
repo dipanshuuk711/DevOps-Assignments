@@ -56,7 +56,7 @@ Open <http://localhost:3000> for the frontend. The Compose setup also publishes 
 
 The [AWS Deployment](AWS_Deployment/) assignment documents three ways to deploy the Docker-with-Node-and-Python application:
 
-1. Run Nginx, the Express frontend, and the Flask backend on one Amazon Linux 2023 EC2 instance. Express calls Flask locally, and Flask stores form submissions in MongoDB Atlas.
+1. Run Nginx, the Express frontend and the Flask backend on one Amazon Linux 2023 EC2 instance. Express calls Flask locally, and Flask stores form submissions in MongoDB Atlas.
 2. Split the frontend and backend across two EC2 instances. Nginx and Express run on the frontend host; Express reaches Flask on port `8000` through the private network, with access restricted to the frontend security group.
 3. Build separate frontend and backend images, push them to Amazon ECR, and run the services on Amazon ECS with ECS Express Mode and VPC networking. MongoDB Atlas remains the database.
 
